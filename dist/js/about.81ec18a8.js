@@ -1,0 +1,2 @@
+"use strict";(Array.isArray(self["webpackChunkecommerce"])?self["webpackChunkecommerce"]:self["webpackChunkecommerce"]=[]).push([[594],{1749:function(e,r,n){n.r(r),n.d(r,{default:function(){return l}});var u=function(){var e=this;e._self._c;return e._m(0)},c=[function(){var e=this,r=e._self._c;return r("div",{staticClass:"about"},[r("h1",[e._v("This is an about page")])])}],s=n(1656),t={},a=s.A(t,u,c,!1,null,null,null),l=a.exports}}]);
+//# sourceMappingURL=about.81ec18a8.js.map
